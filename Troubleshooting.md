@@ -1,2 +1,3 @@
 - Check whether the method name is duplicated to another method name.
+- If you are using mixin pattern, check whether the method you want to use is overridden.
 - Check whether the data key in will_generate is the same as the one you write in the bundle config.
