@@ -1,0 +1,2 @@
+- Check whether the method name is duplicated to another method name.
+- Check whether the data key in will_generate is the same as the one you write in the bundle config.
